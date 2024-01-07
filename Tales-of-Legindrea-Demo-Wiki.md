@@ -1,5 +1,4 @@
 ## Video Demonstration of the Project
-* [https://www.youtube.com/watch?v=6KuTQcIwJwY&t=37s](https://www.youtube.com/watch?v=6KuTQcIwJwY&t=37s)
 * [https://youtu.be/Fh6NFkTs7mA?si=xeI48vXUVTFmy2Mq](https://youtu.be/Fh6NFkTs7mA?si=xeI48vXUVTFmy2Mq)
 
 ## About The Game
