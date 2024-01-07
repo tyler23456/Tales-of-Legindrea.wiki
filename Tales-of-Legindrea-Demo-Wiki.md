@@ -8,6 +8,7 @@
 
 * The following are Screenshots from the game.
 ![Tales of Legindrea ](https://github.com/tyler23456/Tales-of-Legindrea/blob/main/Screenshots/Screenshot2.png)
+![Tales of Legindrea ](https://github.com/tyler23456/Tales-of-Legindrea/blob/main/Screenshots/Screenshot8.png)
 ![Tales of Legindrea ](https://github.com/tyler23456/Tales-of-Legindrea/blob/main/Screenshots/Screenshot3.png)
 ![Tales of Legindrea ](https://github.com/tyler23456/Tales-of-Legindrea/blob/main/Screenshots/Screenshot4.png)
 ![Tales of Legindrea ](https://github.com/tyler23456/Tales-of-Legindrea/blob/main/Screenshots/Screenshot5.png)
