@@ -2,7 +2,7 @@
 * [https://youtu.be/Fh6NFkTs7mA?si=xeI48vXUVTFmy2Mq](https://youtu.be/Fh6NFkTs7mA?si=xeI48vXUVTFmy2Mq)
 
 ## About The Game
-* Tales of Legindrea is an action-adventure, scifi third-person shooter.  It follows a protagonist named Rowin on his first day at Harbingers HQ, a planetary base stationed on 7 Legindrea A.  You play the role of a station guard tasked with protecting important areas from enemy attacks during times of war.
+* Tales of Legindrea is an action-adventure, scifi third-person shooter.  It follows a protagonist named Rowin on his first day at an exoplanetary base called the Harbingers.  You play the role of a station guard tasked with protecting important areas from enemy attacks during times of war.
 * For this project, I wanted to design systems that are commonly used in professional third-person shooters.  For example, using a behavior/ decision tree system for AI decisions, branching dialogue, and when interacting with different objects.  The behavior tree system is similar to what one might see in Unreal Engine, complete with a graph editor.  All the nodes of a graph and all their connections are condensed into a single file in the projects folder, making project organization much easier.  This greatly reduced the need for extra scripts or scriptable objects files.  When debugging, the graph can be used during gameplay to determine the state of each node at any given time.
 * 
 
