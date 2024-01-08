@@ -4,7 +4,7 @@
 ## About The Game
 * Tales of Legindrea is an action-adventure, scifi third-person shooter.  It follows a protagonist named Rowin on his first day at an exoplanetary base called the Harbingers.  You play the role of a station guard tasked with protecting important areas from enemy attacks during times of war.
 * For this project, I wanted to design systems that are commonly used in professional third-person shooters.  For example, using a behavior/ decision tree system for AI decisions, branching dialogue, and when interacting with different objects.  The behavior tree system is similar to what one might see in Unreal Engine, complete with a graph editor.  All the nodes of a graph and all their connections are condensed into a single file in the projects folder, making project organization much easier.  This greatly reduced the need for extra scripts or scriptable objects files.  When debugging, the graph can be used during gameplay to determine the state of each node at any given time.
-* 
+* The game also uses third party/ built in Unity libraries: Cinemachine; Map Magic 2; Polygon Scifi Space and Polygon Nature Pack by Synty Studios, floating animations by PolygonMaker, RPG Character Mechanim Animations by Explosive, RPG VFX Bundle by HOVL Studio, Damage and Hit Sound by J.Bob Sound, Skill Icon Pack by Rexard, 
 
 * The following are Screenshots from the game.
 ![Tales of Legindrea ](https://github.com/tyler23456/Tales-of-Legindrea/blob/main/Screenshots/Screenshot6.png)
