@@ -1,5 +1,5 @@
 ## Video Demonstration of the Project
-* [https://youtu.be/Fh6NFkTs7mA?si=xeI48vXUVTFmy2Mq](https://youtu.be/Fh6NFkTs7mA?si=xeI48vXUVTFmy2Mq)
+* [https://www.youtube.com/watch?v=h4Qsk6yn9y4&t=42s](https://www.youtube.com/watch?v=h4Qsk6yn9y4&t=42s)
 
 ## About The Game
 * Tales of Legindrea is an action-adventure, scifi third-person shooter.  It follows a protagonist named Rowin on his first day at an exoplanetary base called the Harbingers.  You play the role of a station guard tasked with protecting important areas from enemy attacks during times of war.
